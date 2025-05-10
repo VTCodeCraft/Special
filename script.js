@@ -148,12 +148,12 @@ document.addEventListener('DOMContentLoaded', function() {
          if (showerHeartsBtn) {
              // Center the button more prominently on the page
              showerHeartsBtn.style.position = 'absolute';
-             showerHeartsBtn.style.top = '66%';
-             showerHeartsBtn.style.left = '50%';
+             showerHeartsBtn.style.top = '480px';
+             showerHeartsBtn.style.left = '49vw';
              showerHeartsBtn.style.transform = 'translate(-50%, -50%)';
              showerHeartsBtn.style.zIndex = '50';
-             showerHeartsBtn.style.padding = '15px 30px';
-             showerHeartsBtn.style.fontSize = '1.0rem';
+             showerHeartsBtn.style.padding = '10px 15px';
+             showerHeartsBtn.style.fontSize = '0.72rem';
              showerHeartsBtn.style.backgroundColor = 'rgba(75, 0, 130, 0.7)';
              showerHeartsBtn.style.boxShadow = '0 0 20px rgba(120, 180, 255, 0.8)';
              showerHeartsBtn.style.border = '2px solid rgba(120, 180, 255, 0.6)';
