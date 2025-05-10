@@ -78,8 +78,8 @@ document.addEventListener('DOMContentLoaded', function() {
          moon.style.position = 'absolute';
          moon.style.top = '90px';
          moon.style.right = '10px';
-         moon.style.width = '120px';
-         moon.style.height = '120px';
+         moon.style.width = '100px';
+         moon.style.height = '100px';
          moon.style.borderRadius = '50%';
          moon.style.background = 'radial-gradient(circle at 30% 30%, #ffffff, #c0d8ff 70%, #9eb5ec)';
          moon.style.boxShadow = '0 0 40px 20px rgba(160, 190, 255, 0.6)';
