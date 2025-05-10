@@ -540,8 +540,8 @@ document.addEventListener('DOMContentLoaded', function() {
          const messageElement = document.createElement('div');
          messageElement.className = 'custom-message';
          messageElement.textContent = message;
-         messageElement.style.position = 'fixed';
-         messageElement.style.top = '50%';
+         messageElement.style.position = 'absolute';
+         messageElement.style.top = '200%';
          messageElement.style.left = '50%';
          messageElement.style.transform = 'translate(-50%, -50%)';
          messageElement.style.backgroundColor = 'rgba(23, 25, 54, 0.9)';
